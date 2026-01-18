@@ -1,0 +1,28 @@
+/* element selector */
+        h2 {
+            color : red;
+            background-color: greenyellow;
+            
+        }
+          /* universal selector */
+        * {
+            font-style: italic;
+            background-color: black;
+            color: white;
+        }
+        /* id selector */
+        #p1{
+            text-align: end;
+        }
+              /* grup selector */
+        #P1, h2 {
+            text-decoration: underline;
+        }
+        /* class selector */
+        .yp {
+            background-color: yellow;
+            color: black;
+        }
+        .central {
+            text-align: center;
+        }

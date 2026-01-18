@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <form>
+        <h1>Student Information Form</h1><br>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <br>
+
+        <label for="un" >Full Name:</label>
+        <input type="text" id="un" placeholder="Enter your name" name="username" required>
+
+        <br>
+        <br>
+
+        <label for="email">Email :</label>
+
+        <input type="email" id="email" name="email" autocomplete="off" >
+
+        <br>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Minimum 8 character">
+        
+        <br>
+        <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br>
+        <br>
+
+        <label for="bio">Short Bio:</label><br>
+        <textarea id="bio" rows="5" cols="50" placeholder="Tell us about yourself">
+         Tell us about yourself...
+        </textarea>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Gender</legend>
+            <label for="gender">Gender:</label><br>
+        <input type="radio" name="gender" value="m" required> male<br>
+        <input type="radio" name="gender" value="f" required> female<br>
+        <input type="radio" name="gender" value="others" required> others<br>
+        <br>
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Area Intrested</legend>
+             <label>
+            <input type="checkbox" name="option1" value="html"> Web Development<br>
+        </label>
+        <label>
+            <input type="checkbox" name="option2" value="css"> Artificial Intelligence<br>
+        </label>
+        <label>
+            <input type="checkbox" name="option3" value="js"> Data Science<br>
+        </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Programming Skill Level</legend>
+            <label for="sl">Rate your skill(0 to 10)</label><br>
+            <input type="range" id="sl" name="sl" min="0" max="10">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Upload Your Photo</legend>
+            <label for="doc"></label>
+            <input type="file" id="doc"name="doc">
+        </fieldset>
+        <br>
+        <br>
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+    </form>
+</body>
+</html>

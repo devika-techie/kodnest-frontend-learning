@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validation</title>
+
+</head>
+<body>
+    <form>
+    <label for="un">Username:</label>
+    <input type="text" id="un" name="un" pattern="^[A-Za-z]{2,49}$" title="firstname">
+    <br>
+    <br>
+     <!--home work first name lastname fn mn ln  -->
+    
+     <!-- password validation.{8,} 
+      with special character [A-Za-z\d@$!%*?&#{8,}
+      ^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#])[A-Za-z\d@$!%*?&#{12,}$"$ -->
+
+     <label for="pwd">Password:</label>
+     <input type="text" id="pwd" name="pwd" pattern=(?=(.*\d){2,}(?=(.*[A-Z]{2})(?=(.*[a-z}{1}.*[d@$!%*?&#$]){10,}" title="atleast 10 character">
+    <br>
+    <br>
+     <label for="email">Enter Your Email:</label>
+     <input type="email" id="email" name="email" placeholder="prya@gmail.com" pattern="^[a-zA-Z0-9.-%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
+    <br>
+    <br>
+
+    <label for="fm">Full Name:</label>
+     <input type="text" id="fm" name="fm" placeholder=" Devika lakshmi priya" pattern="^[A-z]{1}[a-z]{1,}+[A-Z]{1}[a-z]{1,}+[A-Z]{1}[a-z]{1,}$">
+    
+    <br>
+    <br>
+    <label for="Phone">Phone Number:</label>
+    <input type="text" id="Phone" name="Phone" pattern="^\d{3}-\d{3}-\d{4}$" title="formate">
+
+    
+
+    <input type="submit"> 
+    </form>
+    
+</body>
+</html>

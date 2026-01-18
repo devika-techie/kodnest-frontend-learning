@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <form>
+        <h2>Captcha form</h2>
+    <br>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <br>
+        <label for="Captcha">Captcha * :</label>
+        <input type="text" id="Captcha" required 
+        placeholder="Enter Captcha" name="userCaptcha" title="Captcha - 4fghf" >
+        <br>
+        <br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="username" placeholder="devika2@gmail.com">
+        <br>
+        <br>
+        <label for="un">User Name * :</label>
+        <input type="text" id="us"  placeholder="Enter your name" name="username" required>
+        <br>
+        <br>
+        
+        <label for="pass">Password:</label>
+        <input type="password" placeholder="atleast 8 character along"  id="pass" name="password" required>
+        <br>
+        <br>
+        <label for="Age" >Age :</label>
+        <input type="number" id="age" name="age" min="18" max="60">
+        <br>
+        <br>
+        <label for="date">DOB</label>
+        <input type="date" id="dob" name="dob">
+        </fieldset>
+
+        <br>
+        <br>
+        <fieldset>
+            <legend>Extra Details</legend>
+            <br>
+        <label for="time">Current Time:</label>
+        <input type="datetime-local" id="time" name="time">
+        <br>
+        <br>
+        <label for="url">Enter linkedIn url:</label>
+        <input type="url" id="url" name="url">
+        <br>
+        <br>
+        <label>
+            <input type="checkbox" name="option1" value="html"> HTML
+        </label>
+        <label>
+            <input type="checkbox" name="option2" value="css"> CSS
+        </label>
+        <label>
+            <input type="checkbox" name="option3" value="js"> JavaScript
+        </label>
+        <br>
+        <br>
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" value="m" required> male
+        <input type="radio" name="gender" value="f" required> female
+        <input type="radio" name="gender" value="others" required> others
+        <br>
+        <br>
+        <label for="file">Upload Resume:</label>
+        <input type="file" id="file" name="file" accept=".pdf">
+        <br>
+        <br>
+        <label for="vol">Volume</label>
+        <input type="range" id="vol" min="1" max="10" name="volume">
+        <br>
+        <br>
+        <!-- dropdown list select -->
+         <label for="skills">Skills:</label>
+         <select id="skills" name="skills">
+            <option value="Skills" >HTML</option>
+            <option value="skills">CSS</option>
+            <option value="skills">JavaScript</option>
+         </select>
+         <br>
+         <br>
+        </fieldset>
+          <!-- Text area -->
+           <label for="coment">Comment</label>
+           <textarea id="coment" rows="10" cols="50" placeholder="Enter Comment">
+                Enter Comments here...
+           </textarea>
+         <br>
+         <br>  
+        <input type="submit">
+        <input type="reset">
+        <button>Cancel</button>
+
+
+        <!-- <button type="Submit">Submit</button>
+        <button type="Reset">Reset</button> -->
+        
+    </form>
+    
+</body>
+</html>

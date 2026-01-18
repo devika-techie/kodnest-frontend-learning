@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in css</title>
+    <style>
+        body {
+            background-color: aqua;
+            animation-name: changecolor;
+            animation-duration: 3s;
+        }
+        h1 {
+            animation-name: fadeIn;
+            animation-name: fadeOut;
+            animation-duration: 4s;
+        }
+        @keyframes changecolor {
+            0% {background-color: red;}
+            25% {background-color:aqua;}
+            50% {background-color: yellowgreen;}
+            75% {background-color: orange;}
+            100% {background-color: pink;}
+        }
+        @keyframes fadeIn {
+            0% {
+                opacity: 0; 
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeOut {
+            0% {
+                opacity: 0; 
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Animation in css</h1>
+    
+</body>
+</html>

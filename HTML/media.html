@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        .body {
+            background-color: aliceblue;
+            font-size: 16px;
+        }
+        /* laptop */
+        @media (min-width: 1024px) {
+            body {
+                background-color: aqua;
+                font-size: 20px;
+                color: red;
+
+                }
+        }
+        /* tablets */
+        @media  (min-width: 768px) and (max-width: 1024px) { 
+            body {
+                background-color: orange;
+                font-size: 30px;
+
+            }
+            h1 {
+                background-color: aqua;
+            }
+            
+        }
+        /* mobile */
+        @media (min-width: 320px ) and (max-width: 1024) {
+            body {
+                background-color: purple;
+                font-size: 25;
+
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Welcome to KodNEXT</h1>
+    <p>Im buliding website based on the media queries
+        Academic Paragraphing - how to write an academic paragraphA paragraph is a self-contained unit of discourse in writing dealing with a particular point or idea. It typically consists of several sentences, all related to a single topic, and is separated from other paragraphs by indentation or a blank line. Paragraphs help organize and structure longer pieces of writing, making them easier to read and understand.</p>
+
+    
+</body>
+</html>
